@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Restart Required: we waited until you were 40 tabs deep, mid-sentence, at 2:47 AM, to install an update that changes literally nothing you can see. [Restart now] [Mourn first]";
+  "Restart required: this update fixes nothing you'll notice, breaks two things you will, and we've scheduled it for the exact moment you finally remember what you were doing. [Restart now] [Remind me in 10 minutes, forever]";
 
 function outputDir(): string {
   const fromEnv = process.env.OUTPUT_DIR;
